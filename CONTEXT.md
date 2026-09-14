@@ -6,6 +6,7 @@ Freshness: current
 | Branch | Class | Sources | Merged | Ahead/behind | Worktree | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
 | auto-wip/20260912-210328 | abandoned_auto_wip | local | no | +1/-0 | unattached | subject: chore: add Homelab project contract; paths: homelab.yaml |
+| auto-wip/20260914-100124 | abandoned_auto_wip | local | no | +1/-0 | unattached | subject: chore: add Homelab project contract; paths: homelab.yaml |
 | main | stale | local, origin/main | no | +1/-0 | clean | subject: chore: add Homelab project contract; paths: homelab.yaml |
 | v5 | stale | origin/v5 | no | +92/-1 | unattached | subject: refactor: Rename Aider to Ralex in benchmark/test_benchmark.py; paths: .gitignore, CNAME, CONTRIBUTING.md, HISTORY.md, LICENSE.txt |
 | atlas-code-v3 | stale | origin/atlas-code-v3 | no | +14/-1 | unattached | subject: Add V5 roadmap: self-contained intelligent router design; paths: .gitignore, AGENT_OS.md, PORTABILITY-AND-MVP-ANALYSIS.md, PRODUCTION-READY.md, PROJECT-EVOLUTION.md |
